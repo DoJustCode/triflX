@@ -107,8 +107,8 @@
 - Первый выпуск triflX: проект на Xcode, родные действия в «Быстрых командах» (App Intents), вся функциональность Trifl 1.4 (буфер, папки, фильтры, видео, GIF, PDF, аудио, WebP, AVIF, JPEG XL, метаданные, горячие клавиши, Sparkle-обновления, русский и английский интерфейс).
 - Универсальная сборка (Apple Silicon и Intel), подпись и нотаризация, команда `triflx` и MCP-сервер.
 
-[2.5.1]: https://github.com/DoJustCode/triflx-releases/releases/tag/v2.5.1
-[2.3.0]: https://github.com/DoJustCode/triflx-releases/releases/tag/v2.3.0
-[2.2.0]: https://github.com/DoJustCode/triflx-releases/releases/tag/v2.2.0
-[2.1.0]: https://github.com/DoJustCode/triflx-releases/releases/tag/v2.1.0
-[2.0.0]: https://github.com/DoJustCode/triflx-releases/releases/tag/v2.0.0
+[2.5.1]: https://github.com/DoJustCode/triflX/releases/tag/v2.5.1
+[2.3.0]: https://github.com/DoJustCode/triflX/releases/tag/v2.3.0
+[2.2.0]: https://github.com/DoJustCode/triflX/releases/tag/v2.2.0
+[2.1.0]: https://github.com/DoJustCode/triflX/releases/tag/v2.1.0
+[2.0.0]: https://github.com/DoJustCode/triflX/releases/tag/v2.0.0

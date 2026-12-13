@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/hero.svg" width="460" alt="triflX - сжимает картинки, видео, GIF, PDF и аудио сам"></p>
 
 <p align="center">
-<a href="../../releases/latest"><img alt="Скачать" src="https://img.shields.io/github/v/release/DoJustCode/triflx-releases?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&color=4f6bff&style=for-the-badge"></a>
+<a href="../../releases/latest"><img alt="Скачать" src="https://img.shields.io/github/v/release/DoJustCode/triflX?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&color=4f6bff&style=for-the-badge"></a>
 <img alt="macOS 13+" src="https://img.shields.io/badge/macOS-13%2B-1f2937?style=flat&logo=apple&logoColor=white">
 <img alt="Apple Silicon и Intel" src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-6a3df0?style=flat">
 <img alt="Бесплатно" src="https://img.shields.io/badge/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-0.00%20%E2%82%BD-18a058?style=flat">

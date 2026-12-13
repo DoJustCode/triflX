@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/hero.svg" width="460" alt="triflX compresses images, video, GIF, PDF and audio automatically"></p>
 
 <p align="center">
-<a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/DoJustCode/triflx-releases?label=Download&color=4f6bff&style=for-the-badge"></a>
+<a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/DoJustCode/triflX?label=Download&color=4f6bff&style=for-the-badge"></a>
 <img alt="macOS 13+" src="https://img.shields.io/badge/macOS-13%2B-1f2937?style=flat&logo=apple&logoColor=white">
 <img alt="Apple Silicon and Intel" src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-6a3df0?style=flat">
 <img alt="Free" src="https://img.shields.io/badge/Price-free-18a058?style=flat">
